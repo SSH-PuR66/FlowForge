@@ -1,5 +1,9 @@
 # Chairside Pages edition
 
+**Created and maintained by [Sergio Rodriguez (SSH-PuR66)](https://github.com/SSH-PuR66).**
+
+**The Pages edition of Chairside.** This repository carries the static publication path; [the companion repository](https://github.com/SSH-PuR66/chairside) carries the Cloudflare edition. Inspect the [build scripts](scripts/), [calculator tests](tests/), and [example workflows](templates/).
+
 A static dental workflow prototype by Sergio Rodriguez. Explore an assumptions-based calculator, inspect three workflow graphs, and download their example JSON.
 
 [Live demo](https://ssh-pur66.github.io/chairside-pages/) · [Source](https://github.com/SSH-PuR66/chairside-pages) · [Canonical Cloudflare demo](https://github.com/SSH-PuR66/chairside)
